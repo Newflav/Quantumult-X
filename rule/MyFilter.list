@@ -13,6 +13,7 @@ ip6-cidr, fe80::/10, direct
 host-suffix, apple.com, direct
 host-suffix, icloud.com, direct
 host-suffix, mzstatic.com, direct
+host-suffix, cdn-apple.com, direct
 ip-cidr, 17.249.0.0/16, direct
 ip-cidr, 17.252.0.0/16, direct
 ip-cidr, 17.57.144.0/22, direct
